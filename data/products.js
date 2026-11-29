@@ -1,5 +1,11 @@
 const products = [
   {
+    name: "Maximum Hose Length Plugin",
+    slug: "maximum-hose-length-plugin",
+    description: "Full setup and usage tutorials.",
+    image: "/assets/images/maximum-hose-length-plugin.png"
+  },
+  {
     name: "Advanced Fire Hose",
     slug: "advanced-fire-hose",
     description: "Full setup and usage tutorials.",
